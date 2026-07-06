@@ -11,10 +11,12 @@
             "id": "a988e2dde95bada6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "vscode-editor",
+              "state": {
+                "file": "code/py10.ipynb"
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "py10"
             }
           }
         ]
@@ -150,12 +152,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "code/py10.ipynb",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "大纲"
+              "title": "py10 的大纲"
             }
           }
         ],
@@ -179,6 +182,9 @@
   },
   "active": "a988e2dde95bada6",
   "lastOpenFiles": [
+    "code/py4.ipynb",
+    "code/py2.ipynb",
+    "code/py9.ipynb",
     "code/Python教程-廖雪峰-2025-06-16.pdf",
     "code/py11.ipynb",
     "code/py2.py",
@@ -188,11 +194,8 @@
     "code/py7.py",
     "code/py10.py",
     "code/py12.ipynb",
-    "未命名.base",
     "code/README.md",
     "study.md",
-    "code/py13.ipynb",
-    "code/py12 copy.ipynb",
     "study_完善版.md",
     "README.md",
     "notes/python基础.md",
